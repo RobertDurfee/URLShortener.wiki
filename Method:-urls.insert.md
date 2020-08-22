@@ -3,7 +3,7 @@ Creates a URL resource using the data included in the request.
 ## HTTP Request
 
 ```
-POST https://api.durf.ee/urls
+POST https://api.urls.durfee.io/urls
 ```
 
 ## Path Parameters
@@ -52,7 +52,7 @@ curl \
     --key ~/.url/alice.key.pem \
     --cacert ~/.url/ca.cert.pem \
     -X POST \
-    "https://api.durf.ee/urls" \
+    "https://api.urls.durfee.io/urls" \
     -H "Content-Type: application/json" \
     -d '{
       "url": "https://sinews.siam.org/Details-Page/detecting-gerrymandering-with-mathematics"
