@@ -44,5 +44,5 @@ curl \
     --key ~/.url/alice.key.pem \
     --cacert ~/.url/ca.cert.pem \
     -X GET \
-    "https://api.durf.ee/urls/bOIeVSV"
+    "https://api.urls.durfee.io/urls/bOIeVSV"
 ```
