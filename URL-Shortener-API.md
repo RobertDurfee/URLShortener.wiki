@@ -1,8 +1,8 @@
-REST API for simple, private, permanent URL shortening.
+REST API for simple URL shortening.
 
 ## Service: `api.urls.durfee.io`
 
-The URL Shortener API is provided by this service. It is recommended to use the provided [web]() or [command-line](./urls) interface. If your application needs to call this service using your own libraries, you should use the following information when making the API requests.
+The URL Shortener API is provided by this service. It is recommended to use the provided [command-line](./urls) interface. If your application needs to call this service using your own libraries, you should use the following information when making the API requests.
 
 ### Service Endpoint
 
