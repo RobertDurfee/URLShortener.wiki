@@ -48,9 +48,7 @@ If successful, the response body contains data with the following structure:
 
 ```
 curl \
-    --cert ~/.url/alice.cert.pem \
-    --key ~/.url/alice.key.pem \
-    --cacert ~/.url/ca.cert.pem \
+    --cacert ~/.urls/ca.cert.pem \
     -X POST \
     "https://api.urls.durfee.io/urls" \
     -H "Content-Type: application/json" \
