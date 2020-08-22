@@ -3,7 +3,7 @@ Returns the specified URL resource.
 ## HTTP Request
 
 ```
-GET https://api.durf.ee/urls/{resourceId}
+GET https://api.urls.durfee.io/urls/{resourceId}
 ```
 
 ## Path Parameters
