@@ -1,3 +1,5 @@
+_(The REST `urls` resource code can be found [here](../blob/master/api/main.js#L91).)_
+
 ## Resource: `urls`
 
 Represents a URL resource.
