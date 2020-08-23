@@ -4,7 +4,7 @@ _(The REST API code can be found [here](../blob/master/api/main.js).)_
 
 ## Service: `api.urls.durfee.io`
 
-The URL Shortener API is provided by this service. It is recommended to use the provided [command-line](./urls) interface. If your application needs to call this service using your own libraries, you should use the following information when making the API requests.
+The URL Shortener API is provided by this service. It is recommended to use the provided web interface at [`durf.ee`](https://durf.ee/). _(Note: This domain is pending registration. For the time being, use [`urls.durfee.io`](https://urls.durfee.io/) instead.)_ If your application needs to call this service using your own libraries, you should use the following information when making the API requests.
 
 ### Service Endpoint
 
