@@ -1,5 +1,7 @@
 Creates a URL resource using the data included in the request.
 
+_(The REST API endpoint handler code can be found [here](../blob/master/api/main.js#L129).)_
+
 ## HTTP Request
 
 ```
